@@ -1,0 +1,17 @@
+{
+  "name": "opportunity-scanner-marketplace",
+  "owner": {
+    "name": "nuzkeser"
+  },
+  "metadata": {
+    "description": "Marketplace for the Opportunity Scanner Claude Code plugin (internships & extracurricular activities)."
+  },
+  "plugins": [
+    {
+      "name": "opportunity-scanner",
+      "source": "./",
+      "description": "Search and rank internships and extracurricular activities matched to a CV or stated filters via free public APIs and feeds.",
+      "version": "1.0.0"
+    }
+  ]
+}

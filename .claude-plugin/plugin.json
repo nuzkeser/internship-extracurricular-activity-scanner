@@ -1,0 +1,22 @@
+{
+  "name": "opportunity-scanner",
+  "version": "1.0.0",
+  "description": "Search and rank internships and extracurricular activities (hackathons, fellowships, research programs, competitions, volunteering, and open-source programs) matched to a CV or custom filters using free public APIs and feeds.",
+  "author": {
+    "name": "nuzkeser"
+  },
+  "homepage": "https://github.com/nuzkeser/internship-extracurricular-activity-scanner",
+  "repository": "https://github.com/nuzkeser/internship-extracurricular-activity-scanner",
+  "license": "GPL-3.0",
+  "keywords": [
+    "claude-code",
+    "mcp",
+    "internships",
+    "extracurriculars",
+    "hackathons",
+    "fellowships",
+    "cv",
+    "resume",
+    "career"
+  ]
+}

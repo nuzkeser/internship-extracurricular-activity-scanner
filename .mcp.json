@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "opportunity-scanner": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/scripts/run-mcp.sh",
+      "args": []
+    }
+  }
+}
